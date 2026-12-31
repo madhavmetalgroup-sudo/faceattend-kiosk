@@ -1,6 +1,10 @@
 name: Build FaceAttend APK
 
-on: [push, workflow_dispatch]
+on:
+push:
+branches:
+- main
+workflow_dispatch:
 
 jobs:
 build-apk:
